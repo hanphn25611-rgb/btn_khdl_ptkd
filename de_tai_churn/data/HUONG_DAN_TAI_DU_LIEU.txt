@@ -1,0 +1,9 @@
+Bộ dữ liệu: BankChurners (Credit Card Customers) trên Kaggle.
+File cần có trong thư mục này (data/): BankChurners.csv
+  10.127 dòng, 23 cột; nhãn Attrition_Flag (Attrited Customer = rời bỏ, khoảng 16,07%).
+
+Chú ý: hai cột cuối có tên bắt đầu bằng "Naive_Bayes_Classifier..." gây rò rỉ nhãn, notebook sẽ tự loại.
+
+Các file sau do notebook tự tạo, không cần tải:
+  clean.csv, train.csv, test.csv, feature_config.json   (notebook 02)
+  scored_customers.csv                                   (notebook 03, dùng cho dashboard)

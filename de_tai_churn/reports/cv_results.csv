@@ -1,0 +1,4 @@
+﻿Mô hình,precision,recall,f1,roc_auc,F1 độ lệch chuẩn
+Logistic Regression,0.524,0.851,0.648,0.925,0.011
+Decision Tree,0.721,0.89,0.797,0.934,0.015
+Random Forest,0.866,0.858,0.862,0.985,0.019

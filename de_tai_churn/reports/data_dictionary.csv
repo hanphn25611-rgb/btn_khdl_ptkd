@@ -1,0 +1,23 @@
+﻿cot,kieu_du_lieu,so_gia_tri_khac_nhau,vi_du,y_nghia
+CLIENTNUM,int64,10127,"768805383, 818770008, 713982108","Mã khách hàng (chỉ để định danh, không dùng huấn luyện)"
+Attrition_Flag,str,2,"Existing Customer, Attrited Customer",Nhãn: Existing Customer (còn dùng) hoặc Attrited Customer (rời bỏ)
+Customer_Age,int64,45,"45, 49, 51",Tuổi khách hàng
+Gender,str,2,"M, F","Giới tính (M, F)"
+Dependent_count,int64,6,"3, 5, 4",Số người phụ thuộc
+Education_Level,str,7,"High School, Graduate, Uneducated",Trình độ học vấn
+Marital_Status,str,4,"Married, Single, Unknown",Tình trạng hôn nhân
+Income_Category,str,6,"$60K - $80K, Less than $40K, $80K - $120K",Nhóm thu nhập hằng năm
+Card_Category,str,4,"Blue, Gold, Silver","Hạng thẻ (Blue, Silver, Gold, Platinum)"
+Months_on_book,int64,44,"39, 44, 36",Số tháng gắn bó với ngân hàng
+Total_Relationship_Count,int64,6,"5, 6, 4",Tổng số sản phẩm khách đang dùng
+Months_Inactive_12_mon,int64,7,"1, 4, 2",Số tháng không hoạt động trong 12 tháng gần nhất
+Contacts_Count_12_mon,int64,7,"3, 2, 0",Số lần liên hệ ngân hàng trong 12 tháng gần nhất
+Credit_Limit,float64,6205,"12691.0, 8256.0, 3418.0",Hạn mức tín dụng
+Total_Revolving_Bal,int64,1974,"777, 864, 0",Dư nợ quay vòng
+Avg_Open_To_Buy,float64,6813,"11914.0, 7392.0, 3418.0",Hạn mức còn có thể sử dụng (trung bình 12 tháng)
+Total_Amt_Chng_Q4_Q1,float64,1158,"1.335, 1.541, 2.594",Tỷ lệ thay đổi giá trị giao dịch quý 4 so với quý 1
+Total_Trans_Amt,int64,5033,"1144, 1291, 1887",Tổng giá trị giao dịch 12 tháng
+Total_Trans_Ct,int64,126,"42, 33, 20",Tổng số giao dịch 12 tháng
+Total_Ct_Chng_Q4_Q1,float64,830,"1.625, 3.714, 2.333",Tỷ lệ thay đổi số giao dịch quý 4 so với quý 1
+Avg_Utilization_Ratio,float64,964,"0.061, 0.105, 0.0",Tỷ lệ sử dụng hạn mức trung bình
+churn_flag,int64,2,"0, 1","Nhãn dạng số do nhóm tạo: 1 = rời bỏ, 0 = còn dùng"

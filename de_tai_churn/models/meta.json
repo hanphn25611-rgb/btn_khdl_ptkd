@@ -1,0 +1,6 @@
+{
+  "model": "Random Forest",
+  "t_low": 0.3,
+  "t_high": 0.6,
+  "cv_f1": 0.862
+}

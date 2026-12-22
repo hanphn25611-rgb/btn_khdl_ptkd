@@ -1,0 +1,5 @@
+﻿Mô hình,Accuracy,Precision,Recall,F1,ROC-AUC
+Baseline (luôn đoán không rời bỏ),0.84,0.0,0.0,0.0,0.5
+Logistic Regression,0.856,0.533,0.818,0.646,0.92
+Decision Tree,0.925,0.72,0.871,0.788,0.927
+Random Forest,0.952,0.852,0.849,0.851,0.983
