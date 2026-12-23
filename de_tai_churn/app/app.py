@@ -104,6 +104,11 @@ if page.startswith("1"):
     c4.metric("Nhóm Đỏ (nguy cơ cao)", f"{n_red:,}")
     c5.metric("Nhóm Vàng (có nguy cơ)", f"{n_yellow:,}")
 
+    n_churned = int(df["churn_flag"].sum())
+    d1, d2, _, _, _ = st.columns(5)
+    d1.metric("Khách rời bỏ", f"{n_churned:,}")
+    d2.metric("Khách còn lại", f"{len(df) - n_churned:,}")
+
     left, right = st.columns(2)
     with left:
         seg_count = df["segment"].value_counts().reindex(SEGMENTS).fillna(0).reset_index()
