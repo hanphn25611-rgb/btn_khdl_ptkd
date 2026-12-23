@@ -45,8 +45,6 @@ de_tai_churn/
   bao_cao/, slide/     báo cáo Word, slide (bản khung, cần cập nhật nội dung theo dữ liệu BankChurners)
 ```
 
-**Tình trạng hiện tại:** 3 notebook đã chạy xong trên dữ liệu thật và đã xuất các file kết quả (`reports/*.csv`, `reports/figures/`, `data/scored_customers.csv`, `models/best_model.joblib`). Dashboard Streamlit (`app/app.py`) đã được dựng nhưng chưa kiểm tra đầy đủ khi chạy thật (xem mục 4). File Word và slide trong `bao_cao/`, `slide/` mới là bản khung, chưa dùng cho bài nộp.
-
 ## 4. Chạy code
 
 Cài thư viện (một lần):
@@ -76,20 +74,14 @@ Notebook 03 có `GridSearchCV` cho Random Forest nên có thể chạy vài phú
 
 **Để có link public cho Phụ lục:** đưa thư mục lên GitHub (kèm `requirements.txt`, `app/app.py`, `data/scored_customers.csv`, `reports/*.csv`, `models/meta.json`), rồi triển khai trên Streamlit Community Cloud (miễn phí) với file chính là `app/app.py`. Kiểm tra lại các thông tin triển khai trên trang chính thức của Streamlit trước khi làm.
 
-## 5. Cấu trúc báo cáo (outline giảng viên)
-
-Tóm tắt (Abstract) và từ khóa; 1. Giới thiệu; 2. Cơ sở lý thuyết; 3. Phương pháp thực hiện (có sơ đồ giải thuật và đặc tả hệ thống); 4. Kết quả và phân tích; 5. Thảo luận; 6. Kết luận và đề xuất; 7. Tài liệu tham khảo; 8. Phụ lục.
-
-Quy tắc tài liệu tham khảo: ưu tiên công trình trong 5 năm gần đây (2021-2026); **cấm** MDPI, Frontiers, Hindawi; dùng chuẩn APA 7; mọi liên kết trong Phụ lục phải công khai và đủ quyền truy cập (mở thử bằng trình duyệt ẩn danh).
-
-## 6. Phân công
+## 5. Phân công
 
 | Mảng | Nội dung |
 |---|---|
 | Code | EDA, tiền xử lý, huấn luyện và đánh giá mô hình, mức độ quan trọng của biến, chấm điểm rủi ro, dashboard Streamlit, đóng gói code và link public |
 | Báo cáo | Sửa đề cương sang lĩnh vực ngân hàng, viết các phần 1 đến 8, tóm tắt, tài liệu tham khảo, ghép báo cáo, slide |
 
-## 7. Lịch làm việc
+## 6. Lịch làm việc
 
 Nguyên tắc: việc làm độc lập được thì làm trước (14-20/12), họp 21/12 để cập nhật các phần chung, các việc phụ thuộc kết quả và ghép bài làm sau (22-28/12).
 
@@ -124,12 +116,3 @@ Nguyên tắc: việc làm độc lập được thì làm trước (14-20/12), 
 | 18 | Cả nhóm | Hoàn thiện slide, Phụ lục 3 đến 7 | 26/12 |
 | 19 | Cả nhóm | Kiểm tra chéo: số liệu khớp giữa báo cáo, slide, code; link public mở được | 27/12 |
 | 20 | Cả nhóm | Tập thuyết trình, kiểm tra lần cuối, nộp (29/12 là ngày dự phòng) | 28/12 |
-
-## 8. Quy ước làm việc chung
-
-- Không sửa phần của thành viên khác khi chưa báo.
-- Mọi biểu đồ lưu vào `reports/figures/` để chèn vào báo cáo và slide; đánh số thống nhất.
-- Chỉ fit chuẩn hóa và mã hóa trên tập train hoặc từng fold; không dùng tập test để chọn mô hình hay tinh chỉnh.
-- Không suy luận nhân quả từ mức độ quan trọng của biến hay tương quan.
-- Số liệu của bài báo khác phải ghi rõ nguồn, không trình bày như kết quả của nhóm.
-- Trước khi nộp: chạy lại toàn bộ code từ đầu, mở thử mọi link public bằng trình duyệt ẩn danh.
