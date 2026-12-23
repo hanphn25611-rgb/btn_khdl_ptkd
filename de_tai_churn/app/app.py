@@ -75,7 +75,9 @@ df = scored[
 st.sidebar.markdown("---")
 st.sidebar.caption(
     f"Mô hình: {meta.get('model', 'chưa rõ')}  \n"
-    f"Ngưỡng: Xanh < {meta.get('t_low', 0.3)}, Vàng < {meta.get('t_high', 0.6)}, Đỏ từ {meta.get('t_high', 0.6)}"
+    f"Ngưỡng: Xanh ≤ {meta.get('t_low', 0.3):.0%}, "
+    f"Vàng từ trên {meta.get('t_low', 0.3):.0%} đến {meta.get('t_high', 0.6):.0%}, "
+    f"Đỏ > {meta.get('t_high', 0.6):.0%}"
 )
 
 if df.empty:
